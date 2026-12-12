@@ -1,8 +1,184 @@
 {
- "rev": "20261212-dual-9468",
- "updated": "2026-12-12",
- "count": 9468,
+ "rev": "20261213-dual-9501",
+ "updated": "2026-12-13",
+ "count": 9501,
  "data": [
+  {
+   "company": "安徽起源计划科技有限公司",
+   "cat": "传媒/广告",
+   "date": "2026-12-12",
+   "roles": "设计",
+   "note": "地点：合肥",
+   "portal": "http://www.job.ustc.edu.cn/Recruitment/info.aspx?itemid=70024",
+   "source": "秋招信库(中国科学技术大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "安徽瑞合大数据科技有限公司",
+   "cat": "互联网/软件",
+   "date": "2026-12-12",
+   "roles": "管培生、设计、销售、机械类、产品经理、工程师、供应链、市场、研发类",
+   "note": "地点：芜湖",
+   "portal": "https://aust.ahbys.com/job2.html?jid=84654&cid=28309",
+   "source": "秋招信库(安徽理工大学就业信息网)；秋招信库(蚌埠学院就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "北京世纪宏图文化传播有限公司",
+   "cat": "传媒/广告",
+   "date": "2026-12-12",
+   "roles": "传媒类",
+   "note": "地点：北京",
+   "portal": "https://job.bit.edu.cn/frontpage/bit/html/recruitmentinfoForm.html?positionDetailId=8eed8a990645499ca7f44c1b8c926022&",
+   "source": "秋招信库(北京理工大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "广东冠玮智能科技有限公司",
+   "cat": "智能制造/装备",
+   "date": "2026-12-12",
+   "roles": "设计、销售、工程师",
+   "note": "地点：佛山",
+   "portal": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/3c26e967-4705-d31b-8bf7-6b8998849f58",
+   "source": "秋招信库(武汉理工大学学生就业指导中心)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "广东普赛达材料科技股份有限公司",
+   "cat": "能源",
+   "date": "2026-12-12",
+   "roles": "工程师",
+   "note": "地点：东莞",
+   "portal": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=20583",
+   "source": "秋招信库(中国科学技术大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "广东远华新材料股份有限公司",
+   "cat": "智能制造/装备",
+   "date": "2026-12-12",
+   "roles": "管培生、工程师",
+   "note": "地点：佛山",
+   "portal": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/84052321-bf2a-f8e0-9c81-efdb9d00959b",
+   "source": "秋招信库(武汉理工大学学生就业指导中心)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "力特半导体（无锡）有限公司",
+   "cat": "半导体/电子",
+   "date": "2026-12-12",
+   "roles": "工程师",
+   "note": "地点：无锡",
+   "portal": "https://xym.51job.com/wechat/vuectmjobs/#/index?id=883BF43B-F86D-4274-BD0B-7E32A6024E0B&color=31BE88&prd=yddzy",
+   "source": "秋招信库(安徽理工大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "辽宁华远电力勘察设计有限公司",
+   "cat": "房地产",
+   "date": "2026-12-12",
+   "roles": "设计、机械类、工程师",
+   "note": "地点：营口/沈阳",
+   "portal": "https://neau.bysjy.com.cn/detail/online?id=3647275&menu_id=14053",
+   "source": "秋招信库(东北农业大学就业信息网)；秋招信库(长沙理工大学云就业平台)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "六盘水市教育局",
+   "cat": "教育",
+   "date": "2026-12-12",
+   "roles": "讲师、市场、人事、行政、运营、财务、审计、税务、其他职位",
+   "note": "地点：六盘水",
+   "portal": "https://www.cqbys.com/campusUnion/view/id/741431/mark/0",
+   "source": "秋招信库(西南大学就业网)；秋招信库(重庆大学毕业生就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "南京恒电电子有限公司",
+   "cat": "半导体/电子",
+   "date": "2026-12-12",
+   "roles": "工程师",
+   "note": "地点：南京",
+   "portal": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=19797",
+   "source": "秋招信库(中国科学技术大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "上海集成电路装备材料产业创新中心有限公司",
+   "cat": "半导体/电子",
+   "date": "2026-12-12",
+   "roles": "工程师",
+   "note": "地点：上海",
+   "portal": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=123971",
+   "source": "秋招信库(中国科学技术大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "苏州芯通微电子有限公司",
+   "cat": "半导体/电子",
+   "date": "2026-12-12",
+   "roles": "设计、工程师",
+   "note": "地点：南京",
+   "portal": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=202643",
+   "source": "秋招信库(中国科学技术大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "苏州亿创特智能制造有限公司",
+   "cat": "智能制造/装备",
+   "date": "2026-12-12",
+   "roles": "机械类、工程师",
+   "note": "地点：苏州",
+   "portal": "https://job.hust.edu.cn/zpinfo1/2473960.htm",
+   "source": "秋招信库(华中科技大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "钛能化学集团股份有限公司",
+   "cat": "能源",
+   "date": "2026-12-12",
+   "roles": "管培生",
+   "note": "地点：白银/嘉峪关/马鞍山/贵阳/攀枝花",
+   "portal": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=88c23b15b9944962b3956d9759a43d46",
+   "source": "秋招信库(吉林大学学生就业创业指导与服务中心)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "营口风光新材料股份有限公司",
+   "cat": "能源",
+   "date": "2026-12-12",
+   "roles": "市场、研发类",
+   "note": "地点：营口/榆林/上海/大连",
+   "portal": "https://jiuye.uestc.edu.cn/career/recruitment/online/g5tqdp7spog2?timeType=ALL&page=5&pageSize=10",
+   "source": "秋招信库(电子科技大学就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "住富电梯科技有限公司",
+   "cat": "智能制造/装备",
+   "date": "2026-12-12",
+   "roles": "机械类、工程师",
+   "note": "地点：佛山",
+   "portal": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/ea956458-5329-b40b-1190-bfaf38dae084",
+   "source": "秋招信库(武汉理工大学学生就业指导中心)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
   {
    "company": "巴彦淖尔市牧泉元兴饲料有限责任公司",
    "cat": "其他",
@@ -24,6 +200,18 @@
    "source": "秋招信库(安徽宝信)；飞书校招表",
    "ent": "央企国企",
    "cohort": "2027届"
+  },
+  {
+   "company": "北京海归协会",
+   "cat": "其他",
+   "date": "2026-12-11",
+   "roles": "寒假实习生.专业不限",
+   "note": "【纯实习】 [含免笔试] 地点：北京",
+   "portal": "https://mp.weixin.qq.com/s/E3yLuWpyzKc4GAJSZlBT0w",
+   "source": "飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
   },
   {
    "company": "北京密云农业文化旅游发展集团有限公司",
@@ -70,6 +258,18 @@
    "cohort": "2027届"
   },
   {
+   "company": "财新显影",
+   "cat": "传媒/广告",
+   "date": "2026-12-11",
+   "roles": "实习生",
+   "note": "【纯实习】 [含免笔试] 地点：北京",
+   "portal": "https://www.xiaohongshu.com/discovery/item/6b1819aa000000001203891c?source=webshare&xhsshare=pc_web&xsec_token=AB_Z4o4_BIaiH4k9EL0utgYEUTpgVh-WCdx70PYseDOq0=&xsec_source=pc_share",
+   "source": "飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
+  },
+  {
    "company": "沧州坤兴不锈钢制品有限公司",
    "cat": "智能制造/装备",
    "date": "2026-12-11",
@@ -114,13 +314,13 @@
    "cohort": "2027届"
   },
   {
-   "company": "东能卓环勘察设计有限公司",
-   "cat": "房地产",
+   "company": "东软集团",
+   "cat": "互联网/软件",
    "date": "2026-12-11",
-   "roles": "机械类、设计、工程师",
-   "note": "地点：长沙",
-   "portal": "https://csust.bysjy.com.cn/detail/online?id=3643926",
-   "source": "秋招信库(长沙理工大学云就业平台)",
+   "roles": "软件研发、咨询、职能等（以官网为准）、算法工程师、人工智能工程师、网络安全工程师、通信安全工程师、技术管培生（灵犀计划）、Java开发工程师、C、嵌入式开发工程师、C++开发工程师、C#、.NET开发工程师、Android开发工程师等",
+   "note": "2027届校园招聘；官方投递入口见“投递入口”列。｜[含免笔试] 地点：北京/大连/上海/沈阳/武汉/石家庄",
+   "portal": "https://neusoft-career.zhiye.com/",
+   "source": "秋招信库(手动导入)；飞书校招表",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -268,6 +468,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "贵州江山作物科技有限公司",
+   "cat": "其他",
+   "date": "2026-12-11",
+   "roles": "工程师",
+   "note": "截止：2026-12-31 地点：黔南布依族苗族自治州",
+   "portal": "https://csust.bysjy.com.cn/detail/online?id=3639270",
+   "source": "秋招信库(长沙理工大学云就业平台)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
    "company": "海南文盛锆钛实业有限公司",
    "cat": "快消",
    "date": "2026-12-11",
@@ -277,6 +488,51 @@
    "source": "秋招信库(内农大就业)",
    "ent": "民企",
    "cohort": "2027届"
+  },
+  {
+   "company": "浩鲸科技",
+   "cat": "互联网/软件",
+   "date": "2026-12-11",
+   "roles": "深度学习算法工程师、推理优化工程师、语音算法工程师、算法工程师（能源优化与智能控制）、算法工程师（推理加速）、大模型平台工程师、Python、本体研发工程师、全栈开发工程师（具身智能）、大模型开发工程师、JAVA 开发工程师、开发工程师等",
+   "note": "【含实习】 [秋招补招] [含免笔试] 截止：2026-12-19 地点：北京/南京/福州/长沙/广州/西安",
+   "portal": "https://iwhalecloud1.zhiye.com/campus/jobs",
+   "source": "飞书校招表；秋招信库(浩鲸科技招聘)；秋招信库(手动导入)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "河南资本集团",
+   "cat": "央企国企",
+   "date": "2026-12-11",
+   "roles": "财务会计岗、财务管理岗、数据分析师、后端开发工程师、车载感知与控制算法工程师、嵌入式BSP与视觉驱动开发工程师、投资经理、经营管理岗、费用审核与核算岗",
+   "note": "[含免笔试] 截止：2026-12-22 地点：郑州/新乡/成都",
+   "portal": "https://hnzbjtzp.iguopin.com/jobcampus",
+   "source": "飞书校招表",
+   "ent": "央企国企",
+   "cohort": "2025届、2026届、2027届"
+  },
+  {
+   "company": "恒鑫智能",
+   "cat": "其他",
+   "date": "2026-12-11",
+   "roles": "职能管理类、研发技术类、生产制造类、项目交付类、人力资源管理、财务管理、物流管理、机械设计、机电一体化、工业机器人、软件工程、数控技术、模具设计与制造、机械制造、电气自动化、智能机电技术",
+   "note": "[含免笔试] 地点：中山",
+   "portal": "https://mp.weixin.qq.com/s/uyLTvxgBVjVBOEFQfN_wLg",
+   "source": "飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "后浪",
+   "cat": "传媒/广告",
+   "date": "2026-12-11",
+   "roles": "图书营销实习生（小红书、B站运营方向）",
+   "note": "【纯实习】 地点：北京",
+   "portal": "https://www.xiaohongshu.com/discovery/item/6b17d120000000001600bdbb?source=webshare&xhsshare=pc_web&xsec_token=ABThehVmodYJRkkdgoidnjlirh6QmsSePpNFsbbIx3MjU=&xsec_source=pc_share",
+   "source": "飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
   },
   {
    "company": "湖南大学出版社有限责任公司",
@@ -290,14 +546,36 @@
    "cohort": "2027届"
   },
   {
-   "company": "湖南铼硙科技有限公司",
+   "company": "湖南科亿索智能装备有限公司",
    "cat": "智能制造/装备",
    "date": "2026-12-11",
-   "roles": "设计、工程师、运营、硬件、机械类、管培生、研发类、产品经理",
+   "roles": "机械类、设计、工程师",
+   "note": "地点：长沙",
+   "portal": "https://csust.bysjy.com.cn/detail/online?id=3646524",
+   "source": "秋招信库(长沙理工大学云就业平台)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "湖南铼硙科技有限公司",
+   "cat": "其他",
+   "date": "2026-12-11",
+   "roles": "设计",
+   "note": "地点：长沙",
+   "portal": "https://csust.bysjy.com.cn/detail/online?id=3638017",
+   "source": "秋招信库(长沙理工大学云就业平台)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "湖南伍爱创意文化科技有限公司",
+   "cat": "传媒/广告",
+   "date": "2026-12-11",
+   "roles": "管培生、研发类",
    "note": "截止：2027-04-30 地点：长沙",
    "portal": "https://csust.bysjy.com.cn/detail/online?id=3646730",
-   "source": "秋招信库(长沙理工大学云就业平台)；秋招信库(西安理工大学就业网)",
-   "ent": "央企国企",
+   "source": "秋招信库(长沙理工大学云就业平台)",
+   "ent": "民企",
    "cohort": "2027届"
   },
   {
@@ -356,6 +634,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "聚宽投资",
+   "cat": "金融",
+   "date": "2026-12-11",
+   "roles": "AI算法研究员、量化策略研究员、量化开发、A1Infra、数据开发、大模型应用开发、基金运营、HRBP、渠道经理、法务专员、行政专员、量化策略实习生、AI算法实习生、AI 算法实习生、AI算法研究实习生、AI Infra实习生等",
+   "note": "聚宽投资部分岗位需笔试｜【含实习】 [含免笔试] 地点：北京/上海/深圳/广州",
+   "portal": "https://app.mokahr.com/campus-recruitment/joinquant/92347#/jobs?page=1&anchorName=jobsList",
+   "source": "飞书校招表；秋招信库(手动导入)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
    "company": "康化（上海）新药研发有限公司",
    "cat": "医药",
    "date": "2026-12-11",
@@ -367,6 +656,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "徕博科",
+   "cat": "医药",
+   "date": "2026-12-11",
+   "roles": "生物分析实验室临床中心实验室早期研发实验室职能部门、助理研究员实习生、大分子、小分子、药代动力学项目协调实习生、样本管理实习生、质量控制实习生、质量保证实习生",
+   "note": "【含实习】 [含免笔试] 地点：上海",
+   "portal": "https://young.yingjiesheng.com/xyzlogin?ctmid=1dd41de3-2682-4fee-b678-baae88118742&ehirejobid=&jumpurl=httpsxym.51job.comlogin.aspxctmid1dd41de3-2682-4fee-b678-baae88118742callbackhttps3a2f2fxym.51job.com2fpersonal2fpersonal_applyjob.aspx3fctmid3d800743926jobid3d26prd3dyddzy26property3dundefinedprdyddzyprpcdcpruidbackurlauiduuidpartner",
+   "source": "飞书校招表；秋招信库(手动导入)",
+   "ent": "外企",
+   "cohort": "2027届"
+  },
+  {
    "company": "兰州兰石环保工程有限责任公司",
    "cat": "能源",
    "date": "2026-12-11",
@@ -374,6 +674,29 @@
    "note": "地点：兰州",
    "portal": "https://mp.weixin.qq.com/s/C4p7xhZomtnmCjghfoafWg",
    "source": "秋招信库(兰州交通大学就业平台)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "联合国开发计划署驻华代表处",
+   "cat": "其他",
+   "date": "2026-12-11",
+   "roles": "传播与创新实习生",
+   "note": "【纯实习】 截止：2026-12-20 地点：北京",
+   "portal": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38432",
+   "source": "飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
+  },
+  {
+   "company": "龙旗科技",
+   "cat": "半导体/电子",
+   "date": "2026-12-11",
+   "roles": "基带工程师、结构设计工程师、驱动工程师、自动化结构工程师、应用开发工程师、IT 开发工程师、嵌入式软件开发工程师、软件测试工程师、生产计划工程师、物料计划工程师、资源开发工程师、交付物流工程师、采购履行工程师、组包工艺工程师、散热工程师等",
+   "note": "【含实习】 [秋招补录] [含免笔试] 地点：上海/苏州/合肥/南昌/深圳/惠州",
+   "portal": "https://app.mokahr.com/campus-recruitment/longcheer/166561?locale=zh-CN#/jobs?351123%5B0%5D=%E6%B5%B7%E5%A4%96%E6%A0%A1%E6%8B%9B&page=1&anchorName=jobsList",
+   "source": "飞书校招表；秋招信库(手动导入)",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -389,6 +712,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "宁夏宁创新材料科技有限公司",
+   "cat": "智能制造/装备",
+   "date": "2026-12-11",
+   "roles": "运营、工程师",
+   "note": "地点：中卫/杭州/南宁/郑州/太原/呼和浩特",
+   "portal": "https://csust.bysjy.com.cn/detail/online?id=3642035",
+   "source": "秋招信库(长沙理工大学云就业平台)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
    "company": "诺斯贝尔化妆品股份有限公司",
    "cat": "快消",
    "date": "2026-12-11",
@@ -400,6 +734,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "欧摩威",
+   "cat": "能源",
+   "date": "2026-12-11",
+   "roles": "研发管培生、嵌入式软件工程师（数字钥匙方向）、嵌入式软件工程师（智能车灯方向）、嵌入式软件工程师（UWB、Radar方向）、雷达算法工程师、TalentAcquisitionIntern、SalesAssistantIntern等",
+   "note": "【含实习】 地点：上海/重庆",
+   "portal": "https://msearch.51job.com/jobs/all/coVTcAZ1AxU2tVNQxmXTk.html",
+   "source": "飞书校招表",
+   "ent": "外企",
+   "cohort": "2027届"
+  },
+  {
    "company": "奇瑞汽车",
    "cat": "汽车",
    "date": "2026-12-11",
@@ -408,6 +753,40 @@
    "portal": "https://chery.zhiye.com/campus ｜ 公众号：奇瑞招聘",
    "source": "秋招信库(奇瑞招聘)；秋招信库(奇瑞国际招聘)；秋招信库(手动导入)等",
    "ent": "央企国企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "瑞生国际律师事务所",
+   "cat": "专业服务/咨询",
+   "date": "2026-12-11",
+   "roles": "实习生",
+   "note": "【纯实习】 [含免笔试] 截止：2027-02-01 地点：北京",
+   "portal": "https://www.lwcareers.com/en/beginning-your-legal-career/china/china-summer-internship-program",
+   "source": "飞书校招表",
+   "ent": "外企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
+  },
+  {
+   "company": "睿能科技",
+   "cat": "物流",
+   "date": "2026-12-11",
+   "roles": "诸暨、多岗位类别、研发岗、电气、电子、自动化、机械、通信、微电子、测控、信号、软件、嵌入式软件工程师、电气工程及其自动化、电子信息、机械自动化、嵌入式、软件工程师、硬件工程师、电机结构工程师、电机工艺工程师、结构工程师、助理结构工程师",
+   "note": "睿能科技2027届校园招聘启动，面向研发、市场、制造、工程、供应链等多类岗位，工作地点覆盖福建、浙江、广东等地。｜地点：上海/嘉兴/绍兴/福州",
+   "portal": "http://www.raynen.cn/",
+   "source": "飞书校招表；秋招信库(手动导入)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "山东玖瑞农业集团",
+   "cat": "农牧/食品",
+   "date": "2026-12-11",
+   "roles": "管培生、配方师、兽医师、研发师、动物疾病检测师、技术服务老师、储备品控经理、品管员、化验员、饲料营销、服务营销、储备生产经理、储备采购经理、储备养殖场长、放养经理、驻场实证员、总助、储备人力经理、储备财务经理、审计师、储备销售管理主任等",
+   "note": "[含免笔试] 地点：北京/盘锦/连云港/青岛/淄博/东营",
+   "portal": "https://v.wjx.cn/vm/YKQqiv7.aspx",
+   "source": "飞书校招表；秋招信库(手动导入)",
+   "ent": "民企",
    "cohort": "2027届"
   },
   {
@@ -441,6 +820,40 @@
    "portal": "https://csust.bysjy.com.cn/detail/online?id=3646231",
    "source": "秋招信库(长沙理工大学云就业平台)",
    "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "尚宸私募基金",
+   "cat": "金融",
+   "date": "2026-12-11",
+   "roles": "量化策略实习生、量化数据实习生（数据库方向）、量化数据实习生（财会方向）、量化风控实习生、法务实习生",
+   "note": "【纯实习】 [含免笔试] 地点：上海",
+   "portal": "https://mp.weixin.qq.com/s/RXWsHLyvYyyeV0SLto8JSQ",
+   "source": "飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
+  },
+  {
+   "company": "深圳晟煜新能源科技有限公司",
+   "cat": "智能制造/装备",
+   "date": "2026-12-11",
+   "roles": "工程师、硬件",
+   "note": "地点：深圳",
+   "portal": "https://csust.bysjy.com.cn/detail/online?id=3642243",
+   "source": "秋招信库(长沙理工大学云就业平台)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "深圳空管站",
+   "cat": "央企国企",
+   "date": "2026-12-11",
+   "roles": "通信导航监视人员、气象（观测预报）人员、电子信息类、自动化类、计算机类、导航工程、信息管理与信息系统、电子科学与技术、信息与通信工程、计算机科学与技术、电子信息、大气科学、应用气象学、气象",
+   "note": "截止：2026-12-16 地点：深圳",
+   "portal": "https://job.msatmb.cn:18080/#/jobs",
+   "source": "飞书校招表",
+   "ent": "事业单位",
    "cohort": "2027届"
   },
   {
@@ -499,6 +912,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "四川省宜宾普什集团有限公司",
+   "cat": "央企国企",
+   "date": "2026-12-11",
+   "roles": "技术带头人（技术专家）、财务管理、模具设计工程师、研发工程师、研发工程师（两业融合）、工艺工程师、产品工程师、设计工程师、总装工艺工程师、感知算法工程师、技术研发（铸造、加工）、信息化技术、研发技术、质量工程师、数控机床操作、机械加工工程师等",
+   "note": "截止：2027-01-10 地点：成都/宜宾",
+   "portal": "https://ybgqzp.com/#/multipleInfo/positionSearch?id=TLrYZFAFvEcC8rQQ29YLQ&name=2026",
+   "source": "飞书校招表",
+   "ent": "央企国企",
+   "cohort": "2025届、2026届、2027届"
+  },
+  {
    "company": "四川鑫源霖环保科技有限公司",
    "cat": "能源",
    "date": "2026-12-11",
@@ -508,6 +932,17 @@
    "source": "秋招信库(内农大就业)",
    "ent": "民企",
    "cohort": "2027届"
+  },
+  {
+   "company": "泰昆集团",
+   "cat": "其他",
+   "date": "2026-12-11",
+   "roles": "战略专员、蛋白总经理特别助理、饲料管培生、猪生产管理岗、猪预防兽医师、禽养殖技术员、产品专员、财务会计(硕士)、猪养殖技术员、生产统计员、禽肉屠宰生产管理、禽肉、调理品销售、饲料销售、肉羊养殖技术员、......",
+   "note": "地点：阿克苏/阿拉尔/阿勒泰/昌吉/哈密/和田",
+   "portal": "https://tycoon.zhiye.com/campus/jobs",
+   "source": "秋招信库(手动导入)；飞书校招表",
+   "ent": "民企",
+   "cohort": "2026届、2027届"
   },
   {
    "company": "天津大沽化工股份有限公司",
@@ -543,6 +978,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "天津市水务规划勘测设计有限公司",
+   "cat": "能源",
+   "date": "2026-12-11",
+   "roles": "施工组织设计岗、工程物探岗、水工设计岗、给排水设计岗、建筑设计岗、水文水资源岗、工程规划岗、自动化、信息化岗、监理岗、行政综合岗、出纳岗、工程师",
+   "note": "地点：天津",
+   "portal": "https://mp.weixin.qq.com/s/iJnX2cJimyZ9hrhV74wWHw",
+   "source": "飞书校招表；秋招信库(水务设计公司微信公众号)",
+   "ent": "央企国企",
+   "cohort": "2027届"
+  },
+  {
    "company": "网联清算有限公司",
    "cat": "互联网/软件",
    "date": "2026-12-11",
@@ -554,6 +1000,18 @@
    "cohort": "2027届"
   },
   {
+   "company": "网易青媒",
+   "cat": "传媒/广告",
+   "date": "2026-12-11",
+   "roles": "市场实习生、内容运营实习生、推广实习生、城市漫游计划内容实习生、内容运营实习生（活动方向）、产品运营实习生、标签标注运营实习生、短剧编剧实习生（AI 漫改方向）、新媒体运营实习生（小红书）",
+   "note": "【纯实习】 [含免笔试] 地点：广州/北京/杭州",
+   "portal": "https://mp.weixin.qq.com/s/oe4ZJ838zeAliQNUFmJJLQ",
+   "source": "飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
+  },
+  {
    "company": "威卡（中国）测量技术有限公司",
    "cat": "半导体/电子",
    "date": "2026-12-11",
@@ -563,6 +1021,29 @@
    "source": "秋招信库(北森招聘平台威卡中国招聘)；秋招信库(手动导入)；飞书校招表",
    "ent": "外企",
    "cohort": "2027届"
+  },
+  {
+   "company": "沃尔玛中国",
+   "cat": "中厂",
+   "date": "2026-12-11",
+   "roles": "2027届校招多岗（以官网为准）、支持中心（总部）管培生、山姆采购方向、社区店管培生、业态门店管培生、山姆门店管培生、供应链区域管培生\\\\专业不限、供应链区域管培生、专业不限",
+   "note": "工作地点：深圳·北京·上海（投递入口为官方校招系统/官网招聘页）｜截止：2026-12-23 地点：苏州/广州/深圳",
+   "portal": "https://walmart.zhiye.com/campus",
+   "source": "2027届校园招聘（官方投递入口，已核验）；飞书校招表；秋招信库(手动导入)",
+   "ent": "央企国企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "无锡高新人才集团",
+   "cat": "专业服务/咨询",
+   "date": "2026-12-11",
+   "roles": "人事综合实习生、人力资源实习生",
+   "note": "【纯实习】 地点：无锡",
+   "portal": "https://mp.weixin.qq.com/s/nfn0lrJ2VXKPPQGkkWod-Q",
+   "source": "飞书校招表",
+   "ent": "央企国企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
   },
   {
    "company": "幸福基业物业服务有限公司固安分公司",
@@ -590,11 +1071,22 @@
    "company": "云南省阜外心血管病医院",
    "cat": "医药",
    "date": "2026-12-11",
-   "roles": "其他职位",
-   "note": "地点：昆明",
+   "roles": "其他职位、内科医师、外科医师、手术平台医师（麻醉医师、体外循环医师）、重症医师、检验技师、医技平台医师（超声医师、放射影像医师）、输血技师、区域医疗中心科研骨干、临床医学、内科学、急诊医学、神经病学、外科学、儿外科学、麻醉学、重症医学等",
+   "note": "[含免笔试] 截止：2027-12-31 地点：昆明",
    "portal": "https://ynrszp.mvwchina.com/login",
-   "source": "秋招信库(云南省阜外心血管病医院人力资源公众号)",
+   "source": "秋招信库(云南省阜外心血管病医院人力资源公众号)；飞书校招表",
    "ent": "事业单位",
+   "cohort": "2027届"
+  },
+  {
+   "company": "长沙元光智算科技有限公司",
+   "cat": "半导体/电子",
+   "date": "2026-12-11",
+   "roles": "设计、工程师",
+   "note": "地点：长沙",
+   "portal": "https://csust.bysjy.com.cn/detail/online?id=3642988",
+   "source": "秋招信库(长沙理工大学云就业平台)",
+   "ent": "民企",
    "cohort": "2027届"
   },
   {
@@ -631,6 +1123,28 @@
    "cohort": "2027届"
   },
   {
+   "company": "中国建科",
+   "cat": "房地产",
+   "date": "2026-12-11",
+   "roles": "JAVA开发工程师、计算机、软件工程、建筑学类、土木工程类、景观类、经济类、能源动力类、电气类、计算机类、人工智能类、工程消防类、数字艺术类、建筑历史与遗产保护类、市政环境类、水利类、道桥勘察类、数据信息化类、工程经济、项目管理类等",
+   "note": "地点：北京/天津/深圳/全国",
+   "portal": "https://www.iguopin.com/company/sub/jobs?id=10685293298026381",
+   "source": "飞书校招表",
+   "ent": "央企国企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "中建科工集团绿色科技有限公司",
+   "cat": "房地产",
+   "date": "2026-12-11",
+   "roles": "机械类、设计、工程师",
+   "note": "地点：惠州",
+   "portal": "https://csust.bysjy.com.cn/detail/online?id=3645272",
+   "source": "秋招信库(长沙理工大学云就业平台)",
+   "ent": "央企国企",
+   "cohort": "2027届"
+  },
+  {
    "company": "中山市行程金属表面处理有限公司",
    "cat": "智能制造/装备",
    "date": "2026-12-11",
@@ -651,6 +1165,18 @@
    "source": "秋招信库(三明学院就业信息网)；飞书校招表；秋招信库(周大福招聘)等",
    "ent": "民企",
    "cohort": "2027届"
+  },
+  {
+   "company": "ZINGOLAND",
+   "cat": "游戏/文娱",
+   "date": "2026-12-11",
+   "roles": "行政助理实习生、市场助理实习生、项目助理实习生",
+   "note": "【纯实习】 [含免笔试] 地点：上海",
+   "portal": "https://www.xiaohongshu.com/discovery/item/6b1774e5000000001600b5ea?source=webshare&xhsshare=pc_web&xsec_token=ABThehVmodYJRkkdgoidnjlvsBbXT1OnFu8DSQCq2k0wE=&xsec_source=pc_share",
+   "source": "飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届、2028届（纯实习）",
+   "internOnly": true
   },
   {
    "company": "昂立教育",
@@ -678,7 +1204,7 @@
    "company": "北京瓦特曼智能科技有限公司",
    "cat": "半导体/电子",
    "date": "2026-12-10",
-   "roles": "管培生、IT技术",
+   "roles": "AI×战略运营、供应链、财务、人力、其他职能类、AI×项目管理、现场实施、AI×解决方案、AI×产品、AI×软件开发、AI×电气、AI×机械、AI×算法",
    "note": "地点：北京/长沙",
    "portal": "https://tiv5jzcsyy6.jobs.feishu.cn/index/?spread=UMZJV3C",
    "source": "秋招信库(瓦特曼智能)",
@@ -694,6 +1220,17 @@
    "portal": "https://mp.weixin.qq.com/s/924gmqIOIdAGWHbh3NQ0Qw",
    "source": "秋招信库(魔方小镇咖啡馆)",
    "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "德赛西威",
+   "cat": "汽车",
+   "date": "2026-12-10",
+   "roles": "算法、软件、硬件、智能座舱、智驾、供应链、管培生、算法类、国际化类、智能制造类、应用型类、算法专项、语言专项、智能制造专项、管培生专项、硬件类、职能类、软件类、供应链类、产品项目类、算法类软件类硬件类测试类产品项目类制造工程类供应链类职能类",
+   "note": "汽车电子龙头2027届全球校招9月8日启动，面向2026.10-2027.10毕业；base惠州/成都/上海/深圳/南京及海外｜地点：成都/德国/惠州/南京/上海/深圳",
+   "portal": "https://www.desaysv.com",
+   "source": "秋招信库(手动导入)；飞书校招表",
+   "ent": "外企",
    "cohort": "2027届"
   },
   {
@@ -785,17 +1322,6 @@
    "cohort": "2027届"
   },
   {
-   "company": "浩鲸云计算科技股份有限公司",
-   "cat": "互联网/软件",
-   "date": "2026-12-10",
-   "roles": "管培生、项目管理、产品经理、工程师、培训讲师（俄语、法语方向）、嵌入式软件工程师、推理加速工程师、VLA算法工程师、导航与控制算法工程师、强化学习运控算法工程师、语音算法工程师、交付运维工程师（俄语方向）、海外销售管培生（葡语）等",
-   "note": "【含实习】 [秋招补招] [含免笔试] 截止：2026-12-19 地点：南京/广州/福州/西安/长沙",
-   "portal": "https://iwhalecloud1.zhiye.com/",
-   "source": "秋招信库(浩鲸科技招聘)；秋招信库(手动导入)；飞书校招表",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
    "company": "河南国有资本运营集团有限公司",
    "cat": "其他",
    "date": "2026-12-10",
@@ -847,17 +1373,6 @@
    "note": "[含免笔试] 地点：成都/宁波/深圳/长沙",
    "portal": "https://jiufanglogistics.zhiye.com/campus/jobs",
    "source": "秋招信库(手动导入)；飞书校招表",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "聚宽投资",
-   "cat": "金融",
-   "date": "2026-12-10",
-   "roles": "AI算法研究员、量化策略研究员、量化开发、A1Infra、数据开发、大模型应用开发、基金运营、HRBP、渠道经理、法务专员、行政专员、量化策略实习生、AI 算法实习生、AI算法研究实习生、AI Infra实习生、量化开发实习生等",
-   "note": "聚宽投资部分岗位需笔试｜【含实习】 [含免笔试] 地点：北京/上海/深圳/广州",
-   "portal": "https://app.mokahr.com/campus-recruitment/joinquant/92347?sourceToken=e09c3d2888357ec79c5625eea8d2bf9f#/jobs",
-   "source": "飞书校招表；秋招信库(手动导入)",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -968,17 +1483,6 @@
    "note": "地点：苏州",
    "portal": "https://www.gxzpw.org/vip/szkjdtpxy/131136.html",
    "source": "秋招信库(国家大学生就业服务平台)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "天津市水务规划勘测设计有限公司",
-   "cat": "能源",
-   "date": "2026-12-10",
-   "roles": "工程师",
-   "note": "地点：天津",
-   "portal": "https://mp.weixin.qq.com/s/iJnX2cJimyZ9hrhV74wWHw",
-   "source": "秋招信库(水务设计公司微信公众号)",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -1124,6 +1628,17 @@
    "source": "秋招信库(中南空管局技术保障中心)",
    "ent": "央企国企",
    "cohort": "2027届"
+  },
+  {
+   "company": "HelloTalk",
+   "cat": "互联网/软件",
+   "date": "2026-12-10",
+   "roles": "AI 产品与应用、AI 增长与运营、AI 技术研发、AI 业务工程师（FDE）、AI 创新项目人才（OPC）",
+   "note": "[含免笔试] 地点：深圳/上海",
+   "portal": "https://hellotalk.jobs.feishu.cn/967498",
+   "source": "秋招信库(手动导入)；飞书校招表",
+   "ent": "民企",
+   "cohort": "2025届、2026届、2027届"
   },
   {
    "company": "21世纪经济报道",
@@ -1281,6 +1796,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "海大集团",
+   "cat": "快消",
+   "date": "2026-12-09",
+   "roles": "研发与技术（水产、动科、动医、生物、化学等）、饲料与养殖生产、市场、服务营销、职能管理、产品线管培生、技术服务工程师、服务营销员、配方师、研发工程师、育种工程师、兽医师、实验员、生产校招生(饲料)、生产技师(生猪养殖、水产养殖)、品管员等",
+   "note": "全球农牧饲料龙头2027届校招8月中下旬正式启动、简历投递至2027年6月30日；面向海内外2027届毕业生；官方公众号有详细推文与岗位入口｜[秋招提前批] [含免笔试] 地点：海外/全国/印度尼西亚/厄瓜多尔/天津/唐山",
+   "portal": "https://haid1.zhiye.com/campus/jobs ｜ 公众号：海大招聘",
+   "source": "https://mp.weixin.qq.com/s/z-DWF8-Ca5sf_aqM2nWMJQ；秋招信库(手动导入)；飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
    "company": "禾赛科技",
    "cat": "中厂",
    "date": "2026-12-09",
@@ -1334,6 +1860,17 @@
    "source": "秋招信库(极兔招聘)；秋招信库(手动导入)；飞书校招表",
    "ent": "民企",
    "cohort": "2027届"
+  },
+  {
+   "company": "江西沃格光电集团股份有限公司",
+   "cat": "半导体/电子",
+   "date": "2026-12-09",
+   "roles": "FAE工程师、开发质量工程师、产品开发工程师、仿真工程师、工艺开发工程师、电子工程师、结构工程师、光学工程师、生产管理工程师、设备管理工程师、测试设备管理工程师、工艺、良率工程师 等20个校招岗位、设计、人事、行政、销售、财务、审计、税务等",
+   "note": "[含免笔试] 地点：东莞/新余/天门/成都",
+   "portal": "https://wgtechjx.zhiye.com/campus/jobs",
+   "source": "秋招信库(沃格集团招聘官网)；秋招信库(沃格光电)；秋招信库(手动导入)等",
+   "ent": "民企",
+   "cohort": "2026届、2027届"
   },
   {
    "company": "锦州开元石化公司",
@@ -2033,6 +2570,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "道旅科技",
+   "cat": "互联网/软件",
+   "date": "2026-12-08",
+   "roles": "海外渠道运营（深圳）、业务助理 （ME）、后端开发工程师、数据开发、AI应用研究、市场营销助理(Marketing Assistant)、业务拓展经理、海外渠道运营（上海）、中国直签运营（上海、北京）、技术运营、AI应用研究员",
+   "note": "[含免笔试] 地点：深圳/北京/上海",
+   "portal": "https://dida.zhiye.com/campus/detail?jobAdId=e67b598c-480e-44d8-867b-8b97cffec439",
+   "source": "秋招信库(手动导入)；飞书校招表",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
    "company": "广东快客电子商务有限公司",
    "cat": "快消",
    "date": "2026-12-08",
@@ -2397,18 +2945,6 @@
    "cohort": "2026届、2027届"
   },
   {
-   "company": "文森律师事务所",
-   "cat": "专业服务/咨询",
-   "date": "2026-12-08",
-   "roles": "跨境法律实务、全球办公室实习、法学",
-   "note": "【纯实习】 [含免笔试] 截止：2026-12-12 地点：上海/海外",
-   "portal": "https://mp.weixin.qq.com/s/qce9hg3jobqiV71pQA1kAw?scene=1&click_id=1570518561",
-   "source": "飞书校招表",
-   "ent": "民企",
-   "cohort": "2027届、2028届（纯实习）",
-   "internOnly": true
-  },
-  {
    "company": "芜湖东昊网络科技有限公司",
    "cat": "快消",
    "date": "2026-12-08",
@@ -2672,6 +3208,17 @@
    "portal": "https://www.gxrc.com/Article/info/703e1d88-0dcf-4a8a-8f36-412daad34484",
    "source": "秋招信库(广西人才网)；飞书校招表",
    "ent": "央企国企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "国任财产保险股份有限公司",
+   "cat": "金融",
+   "date": "2026-12-07",
+   "roles": "保险类",
+   "note": "地点：武汉/乌鲁木齐/成都/宁波/深圳",
+   "portal": "https://guorenzp.zhiye.com/campus/jobs",
+   "source": "秋招信库(国任保险招聘官网)",
+   "ent": "民企",
    "cohort": "2027届"
   },
   {
@@ -3208,6 +3755,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "中海物业",
+   "cat": "房地产",
+   "date": "2026-12-07",
+   "roles": "客户服务岗、品质督导岗、环境管理岗、财务管理岗、人力资源岗、法律合规岗、工程管理岗、社区增值业务岗、文旅业务岗、市场拓展岗、市场营销策划岗",
+   "note": "[含免笔试] 截止：2027-07-31 地点：北京/成都/重庆/佛山/广州/海南",
+   "portal": "https://copm.zhiye.com/campus/jobs",
+   "source": "秋招信库(手动导入)；飞书校招表",
+   "ent": "央企国企",
+   "cohort": "2027届、2026届"
+  },
+  {
    "company": "中航贵州飞机有限责任公司",
    "cat": "央企国企",
    "date": "2026-12-07",
@@ -3577,7 +4135,7 @@
    "cat": "快消",
    "date": "2026-12-06",
    "roles": "多岗（以官网为准）、管培生、销售、零售管培生、专业不限",
-   "note": "周大福招聘官网（闪耀校招），全国300+城市。三福2027届秋季校园招聘正式启动，面向2027届全国高校毕业生（毕业时间2026年9月–2027年8月），开放商品线、运营线、职能线岗位方向，实习与全职机会同步开放，工作地点覆盖全国300+城市（具体以网申系统为准），招满即止。｜[含免笔试] 地点：全国",
+   "note": "周大福招聘官网（闪耀校招），全国300+城市。三福2027届秋季校园招聘正式启动，面向2027届全国高校毕业生（毕业时间2026年9月–2027年8月），开放商品线、运营线、职能线岗位方向，实习与全职机会同步开放，工作地点覆盖全国300+城市（具体以网申系统为准），招满即止。｜[含免笔试] 地点：全国/西安",
    "portal": "https://ctf.zhiye.com/campus/jobs",
    "source": "官方校招系统（自动核验）；秋招信库(周大福招聘)；飞书校招表",
    "ent": "民企",
@@ -3594,17 +4152,6 @@
    "ent": "外企",
    "cohort": "2027届、2028届（纯实习）",
    "internOnly": true
-  },
-  {
-   "company": "安徽新华教育集团有限公司",
-   "cat": "教育",
-   "date": "2026-12-05",
-   "roles": "市场、人事、行政、运营、财务、审计、税务、其他职位、讲师、IT技术、工程师",
-   "note": "地点：全国",
-   "portal": "https://www.cqbys.com/campusUnion/view/id/741190/mark/0",
-   "source": "秋招信库(重庆大学毕业生就业信息网)；秋招信库(西南大学就业网)；秋招信库(新华招聘)",
-   "ent": "民企",
-   "cohort": "2027届"
   },
   {
    "company": "安图生物",
@@ -3996,10 +4543,10 @@
    "company": "新华教育集团",
    "cat": "教育",
    "date": "2026-12-05",
-   "roles": "市场、教学、职能、综合、新媒体运营、行政文秘、人力资源、内部审计、投资者关系、AI智能体开发工程师、软件开发工程师、运维工程师、语文教师、数学教师、英语教师、思政教师、心理健康教师、职业规划教师、班主任、中餐烹饪教师、西餐烹饪教师等",
+   "roles": "市场、教学、职能、综合、新媒体运营、行政文秘、人力资源、内部审计、投资者关系、AI智能体开发工程师、软件开发工程师、运维工程师、语文教师、数学教师、英语教师、思政教师、心理健康教师、职业规划教师、班主任、中餐烹饪教师、西餐烹饪教师、财务等",
    "note": "[含免笔试] 地点：全国",
    "portal": "https://hr.xhe.cn:8031/#/position?id=61",
-   "source": "飞书校招表；秋招信库(手动导入)",
+   "source": "飞书校招表；秋招信库(新华招聘)；秋招信库(手动导入)",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -4013,17 +4560,6 @@
    "source": "飞书校招表；秋招信库(信达一汽保理)",
    "ent": "央企国企",
    "cohort": "2026届、2027届"
-  },
-  {
-   "company": "宜宾五粮液股份有限公司",
-   "cat": "央企国企",
-   "date": "2026-12-05",
-   "roles": "汽车衡司秤员、成品酒库保管员、智能仓运营专员、智能仓机电维护专员、制曲操作岗、财务专员、智能控制组操作岗、磨粉楼操作岗、供水操作岗、供电操作岗、供汽操作岗、设备计量专员、机电维修操作岗、酿酒操作岗食品科学与工程类、计算机类、机械类、仪器类等",
-   "note": "截止：2026-12-16 地点：宜宾",
-   "portal": "https://ybgqzp.com/#/multipleInfo/positionSearch?id=9jKFREXuRpjzWOFtFPi8Q&name=2026",
-   "source": "飞书校招表",
-   "ent": "央企国企",
-   "cohort": "2027届、2026届、2025届"
   },
   {
    "company": "源升智能机器人（深圳）有限公司",
@@ -4166,17 +4702,6 @@
    "note": "地点：重庆",
    "portal": "https://msearch.51job.com/jobs/all/coBGdcP186BzsGa1QzVjY.html",
    "source": "秋招信库(重庆欢乐谷happyvalley)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "道旅科技Dida",
-   "cat": "传媒/广告",
-   "date": "2026-12-04",
-   "roles": "技术运营业务拓展经理中国直签运营市场营销助理海外渠道运营、海外渠道运营（深圳）、业务助理 （ME）、后端开发工程师、数据开发、AI应用研究、市场营销助理(Marketing Assistant)、业务拓展经理、海外渠道运营（上海）等",
-   "note": "[含免笔试] 地点：上海/北京/深圳",
-   "portal": "https://dida.zhiye.com/campus/jobs",
-   "source": "飞书校招表；秋招信库(手动导入)",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -4662,17 +5187,6 @@
    "cohort": "2026届、2027届"
   },
   {
-   "company": "中海物业",
-   "cat": "房地产",
-   "date": "2026-12-04",
-   "roles": "客户服务岗、品质督导岗、环境管理岗、财务管理岗、人力资源岗、法律合规岗、工程管理岗、社区增值业务岗、文旅业务岗、市场拓展岗、市场营销策划岗",
-   "note": "[含免笔试] 截止：2027-07-31 地点：北京/成都/重庆/佛山/广州/海南",
-   "portal": "https://copm.zhiye.com/campus/jobs",
-   "source": "秋招信库(手动导入)；飞书校招表",
-   "ent": "央企国企",
-   "cohort": "2027届、2026届"
-  },
-  {
    "company": "转转集团",
    "cat": "互联网/软件",
    "date": "2026-12-04",
@@ -5001,6 +5515,17 @@
    "portal": "https://www.hzmetro.com/RecruitmentShow.aspx?ID=11801#/newsCenter/newsContent?id=1687",
    "source": "飞书校招表",
    "ent": "央企国企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "杭州美仪自动化技术股份有限公司",
+   "cat": "智能制造/装备",
+   "date": "2026-12-03",
+   "roles": "新媒体运营—2027届、物联网产品应用工程师（偏研究与实施）—2027届、客户运营—2027届、传感器研发工程师—2027届、产品认证工程师—2027届、渠道运营专员—2027届、电商、搜索运营专员—2027届、产品工程师—2027届等",
+   "note": "地点：嘉兴/杭州/乌鲁木齐/桐乡",
+   "portal": "https://supmea1.zhiye.com/jobs",
+   "source": "秋招信库(美仪股份招聘官网)；秋招信库(手动导入)；飞书校招表",
+   "ent": "民企",
    "cohort": "2027届"
   },
   {
@@ -5704,17 +6229,6 @@
    "note": "地点：全国",
    "portal": "https://job.ncss.cn/student/m/jobs/HPP61WoBcN56zS5B5UXkPw/corp.html",
    "source": "秋招信库(内农大就业)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "海大集团",
-   "cat": "快消",
-   "date": "2026-12-02",
-   "roles": "研发与技术（水产、动科、动医、生物、化学等）、饲料与养殖生产、市场、服务营销、职能管理、产品线管培生、技术服务工程师、服务营销员、配方师、研发工程师、育种工程师、兽医师、实验员、生产校招生(饲料)、生产技师(生猪养殖、水产养殖)、品管员等",
-   "note": "全球农牧饲料龙头2027届校招8月中下旬正式启动、简历投递至2027年6月30日；面向海内外2027届毕业生；官方公众号有详细推文与岗位入口｜[秋招提前批] [含免笔试] 地点：海外/全国/印度尼西亚/厄瓜多尔/天津/唐山",
-   "portal": "https://haid1.zhiye.com/campus/jobs ｜ 公众号：海大招聘",
-   "source": "https://mp.weixin.qq.com/s/z-DWF8-Ca5sf_aqM2nWMJQ；秋招信库(手动导入)；飞书校招表",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -7707,17 +8221,6 @@
    "source": "飞书校招表",
    "ent": "央企国企",
    "cohort": "2027届"
-  },
-  {
-   "company": "中国雄安集团",
-   "cat": "房地产",
-   "date": "2026-11-29",
-   "roles": "管培生计划投资类、管培生计划数智化类、管培生计划财务类、管培生计划法律类、铁军雄才计划运营管理类、铁军雄才计划数智化类、铁军雄才计划研发类、铁军雄才计划投资类、铁军雄才计划设计类、铁军雄才计划成本招采类、“管培生”计划-投资类、数智化类等",
-   "note": "截止：2026-12-12 地点：雄安",
-   "portal": "https://chinaxiongangroup.iguopin.com/jobCampus",
-   "source": "飞书校招表；秋招信库(国聘)；秋招信库(手动导入)",
-   "ent": "央企国企",
-   "cohort": "2026届、2027届"
   },
   {
    "company": "中化云龙有限公司",
@@ -10043,17 +10546,6 @@
    "internOnly": true
   },
   {
-   "company": "HelloTalk",
-   "cat": "互联网/软件",
-   "date": "2026-11-26",
-   "roles": "AI 产品与应用、AI 增长与运营、AI 技术研发、AI 业务工程师（FDE）、AI 创新项目人才（OPC）",
-   "note": "[含免笔试] 地点：深圳/上海",
-   "portal": "https://hellotalk.jobs.feishu.cn/967498",
-   "source": "秋招信库(手动导入)；飞书校招表",
-   "ent": "民企",
-   "cohort": "2025届、2026届、2027届"
-  },
-  {
    "company": "iGPSPORT迹驰",
    "cat": "传媒/广告",
    "date": "2026-11-26",
@@ -10097,17 +10589,6 @@
    "portal": "https://app.mokahr.com/campus-recruitment/atlascopcogroup/142305#/page/%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98",
    "source": "飞书校招表",
    "ent": "外企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "安徽艾约塔硅油有限公司",
-   "cat": "快消",
-   "date": "2026-11-25",
-   "roles": "市场、机械类、销售、研发类",
-   "note": "地点：蚌埠",
-   "portal": "https://bbc.ahbys.com/job2.html?jid=27665&cid=43548",
-   "source": "秋招信库(蚌埠学院就业信息网)",
-   "ent": "民企",
    "cohort": "2027届"
   },
   {
@@ -10185,17 +10666,6 @@
    "portal": "https://job.dahuatech.com",
    "source": "秋招信库(大华股份招聘)；秋招信库(手动导入)；秋招信库(大华股份招聘公众号)等",
    "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "德赛西威",
-   "cat": "汽车",
-   "date": "2026-11-25",
-   "roles": "算法、软件、硬件、智能座舱、智驾、供应链、管培生、算法类、国际化类、智能制造类、应用型类、算法专项、语言专项、智能制造专项、管培生专项、硬件类、职能类、软件类、供应链类、产品项目类、算法类软件类硬件类测试类产品项目类制造工程类供应链类职能类",
-   "note": "汽车电子龙头2027届全球校招9月8日启动，面向2026.10-2027.10毕业；base惠州/成都/上海/深圳/南京及海外｜地点：成都/德国/惠州/南京/上海/深圳",
-   "portal": "https://www.desaysv.com",
-   "source": "秋招信库(手动导入)；飞书校招表",
-   "ent": "外企",
    "cohort": "2027届"
   },
   {
@@ -11772,17 +12242,6 @@
    "cohort": "2027届"
   },
   {
-   "company": "睿能科技",
-   "cat": "物流",
-   "date": "2026-11-23",
-   "roles": "诸暨、多岗位类别、嵌入式软件工程师、电气工程及其自动化、电子信息、自动化、机械自动化、嵌入式、软件工程师、硬件工程师、电机结构工程师、电机工艺工程师、结构工程师、助理结构工程师、技术服务工程师、质量工程师、制造工程师、工艺工程师、IE工程师",
-   "note": "睿能科技2027届校园招聘启动，面向研发、市场、制造、工程、供应链等多类岗位，工作地点覆盖福建、浙江、广东等地。｜地点：嘉兴",
-   "portal": "http://www.raynen.cn/",
-   "source": "飞书校招表；秋招信库(手动导入)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
    "company": "赛力斯",
    "cat": "汽车",
    "date": "2026-11-23",
@@ -11935,17 +12394,6 @@
    "source": "秋招信库(51job)；飞书校招表",
    "ent": "民企",
    "cohort": "2027届"
-  },
-  {
-   "company": "泰昆集团",
-   "cat": "其他",
-   "date": "2026-11-23",
-   "roles": "战略专员、蛋白总经理特别助理、饲料管培生、猪生产管理岗、猪预防兽医师、禽养殖技术员、产品专员、财务会计(硕士)、猪养殖技术员、生产统计员、禽肉屠宰生产管理、禽肉、调理品销售、饲料销售、肉羊养殖技术员、......",
-   "note": "地点：阿克苏/阿拉尔/阿勒泰/昌吉/哈密/和田",
-   "portal": "https://tycoon.zhiye.com/campus/jobs",
-   "source": "秋招信库(手动导入)；飞书校招表",
-   "ent": "民企",
-   "cohort": "2026届、2027届"
   },
   {
    "company": "天津泰达资源循环集团股份有限公司",
@@ -14659,17 +15107,6 @@
    "note": "地点：武汉/南京",
    "portal": "http://www.cjw.gov.cn/zwzc/zdgk/rsgl/rszl/qyrs/202611/t20261109_63856.shtml",
    "source": "秋招信库(长江水利网)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "杭州美仪自动化技术股份有限公司",
-   "cat": "智能制造/装备",
-   "date": "2026-11-18",
-   "roles": "新媒体运营—2027届、物联网产品应用工程师（偏研究与实施）—2027届、客户运营—2027届、传感器研发工程师—2027届、产品认证工程师—2027届、渠道运营专员—2027届、电商、搜索运营专员—2027届、产品工程师—2027届等",
-   "note": "地点：嘉兴/杭州/乌鲁木齐/桐乡",
-   "portal": "https://supmea1.zhiye.com/jobs",
-   "source": "秋招信库(美仪股份招聘官网)；秋招信库(手动导入)；飞书校招表",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -20600,17 +21037,6 @@
    "cohort": "2027届"
   },
   {
-   "company": "龙旗科技",
-   "cat": "半导体/电子",
-   "date": "2026-11-07",
-   "roles": "散热工程师、功耗工程师、射频工程师、结构设计工程师、基带工程师、嵌入式软件开发工程师、驱动工程师、算法工程师、应用开发工程师、协议工程师、产品质量工程师、客户服务工程师、包装工程师、采购履行工程师、总账会计专员、硬件类、软件类、结构类",
-   "note": "[含免笔试] 地点：上海/苏州/深圳/惠州/西安",
-   "portal": "https://app.mokahr.com/campus-recruitment/longcheer/166561?locale=zh-CN#/jobs?351123%5B0%5D=%E6%B5%B7%E5%A4%96%E6%A0%A1%E6%8B%9B&page=1&anchorName=jobsList",
-   "source": "飞书校招表；秋招信库(手动导入)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
    "company": "美图公司",
    "cat": "互联网/软件",
    "date": "2026-11-07",
@@ -22878,17 +23304,6 @@
    "source": "秋招信库(湘温集团)",
    "ent": "民企",
    "cohort": "2027届"
-  },
-  {
-   "company": "江西沃格光电集团股份有限公司",
-   "cat": "半导体/电子",
-   "date": "2026-11-02",
-   "roles": "FAE工程师、开发质量工程师、产品开发工程师、仿真工程师、工艺开发工程师、电子工程师、结构工程师、光学工程师、生产管理工程师、设备管理工程师、测试设备管理工程师、工艺、良率工程师 等20个校招岗位、设计、人事、行政、销售、财务、审计、税务等",
-   "note": "[含免笔试] 地点：东莞/新余/天门/成都",
-   "portal": "https://wgtechjx.zhiye.com/campus/jobs",
-   "source": "秋招信库(沃格集团招聘官网)；秋招信库(沃格光电)；秋招信库(手动导入)等",
-   "ent": "民企",
-   "cohort": "2026届、2027届"
   },
   {
    "company": "九方智投",
@@ -32572,6 +32987,17 @@
    "cohort": "2027届、2026届"
   },
   {
+   "company": "新代科技（苏州）有限公司",
+   "cat": "半导体/电子",
+   "date": "2026-10-18",
+   "roles": "工程师",
+   "note": "地点：苏州/广州/南京/南通/徐州/杭州",
+   "portal": "https://51uns.bysjy.com.cn/Announce/Details/3623538?schoolCode=10700",
+   "source": "秋招信库(西安理工大学就业网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
    "company": "浙江剑桥通信设备有限公司",
    "cat": "半导体/电子",
    "date": "2026-10-18",
@@ -34933,6 +35359,17 @@
    "note": "地点：北京",
    "portal": "http://campus.51job.com/bjrcb2027/",
    "source": "秋招信库(51job)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
+   "company": "北京数码大方科技股份有限公司",
+   "cat": "互联网/软件",
+   "date": "2026-10-14",
+   "roles": "管培生、研发类、工程师、产品经理",
+   "note": "地点：北京/天津/南京",
+   "portal": "https://51uns.bysjy.com.cn/Announce/Details/3620836?schoolCode=10700",
+   "source": "秋招信库(西安理工大学就业网)",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -39337,6 +39774,17 @@
    "cohort": "2027届"
   },
   {
+   "company": "新华三技术有限公司",
+   "cat": "半导体/电子",
+   "date": "2026-10-09",
+   "roles": "IT技术、财务、审计、税务、工程师",
+   "note": "地点：北京/杭州/上海/合肥/成都/武汉",
+   "portal": "https://www.cqbys.com/campusUnion/view/id/737402/mark/0",
+   "source": "秋招信库(重庆大学毕业生就业信息网)",
+   "ent": "民企",
+   "cohort": "2027届"
+  },
+  {
    "company": "益诺思",
    "cat": "医药",
    "date": "2026-10-09",
@@ -43085,17 +43533,6 @@
    "portal": "https://hr.weidian.com/Campus",
    "source": "2027届校园招聘（官方投递入口，已核验）；飞书校招表；秋招信库(手动导入)",
    "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "沃尔玛中国",
-   "cat": "中厂",
-   "date": "2026-10-01",
-   "roles": "2027届校招多岗（以官网为准）、支持中心（总部）管培生、业态门店管培生、山姆门店管培生、供应链区域管培生\\\\专业不限、供应链区域管培生、专业不限",
-   "note": "工作地点：深圳·北京·上海（投递入口为官方校招系统/官网招聘页）｜地点：深圳/全国",
-   "portal": "https://walmart.zhiye.com/campus",
-   "source": "2027届校园招聘（官方投递入口，已核验）；飞书校招表；秋招信库(手动导入)",
-   "ent": "央企国企",
    "cohort": "2027届"
   },
   {
@@ -50937,17 +51374,6 @@
    "cohort": "2027届"
   },
   {
-   "company": "国任财产保险股份有限公司",
-   "cat": "金融",
-   "date": "2026-09-22",
-   "roles": "保险类",
-   "note": "地点：武汉/乌鲁木齐/成都/宁波",
-   "portal": "https://guorenzp.zhiye.com/campus/jobs",
-   "source": "秋招信库(国任保险招聘官网)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
    "company": "国网山东省电力公司",
    "cat": "能源",
    "date": "2026-09-22",
@@ -54656,17 +55082,6 @@
    "note": "地点：济南",
    "portal": "https://mp.weixin.qq.com/s/1nLsx3P5Sv1raW1i1lozjQ",
    "source": "秋招信库(博科生物)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "山东玖瑞农业集团",
-   "cat": "农牧/食品",
-   "date": "2026-09-20",
-   "roles": "管培生 (配方师、兽医师、研发师)、配方师、研发师、动物疾病检测师、技术服务老师、储备品控经理、品管员、化验员、饲料营销、服务营销、储备生产经理、储备采购经理、储备养殖场长、放养经理、驻场实证员、储备销售管理主任、总助、储备人力经理等",
-   "note": "[含免笔试] 地点：临沂/潍坊/日照/德州/菏泽/泰安",
-   "portal": "https://v.wjx.cn/vm/YKQqiv7.aspx",
-   "source": "飞书校招表；秋招信库(手动导入)",
    "ent": "民企",
    "cohort": "2027届"
   },
@@ -62149,17 +62564,6 @@
    "portal": "https://mp.weixin.qq.com/s/GO5wSQBux5NJNZ-8Bd8Tfg",
    "source": "飞书校招表；秋招信库(手动导入)",
    "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
-   "company": "徕博科",
-   "cat": "医药",
-   "date": "2026-09-15",
-   "roles": "生物分析实验室临床中心实验室早期研发实验室职能部门",
-   "note": "[含免笔试] 地点：上海",
-   "portal": "https://young.yingjiesheng.com/xyzlogin?ctmid=1dd41de3-2682-4fee-b678-baae88118742&ehirejobid=&jumpurl=https%3A%2F%2Fxyz.51job.com%2FExternal%2FOthers%2FLogin51.aspx%3FCtmID%3D1dd41de3-2682-4fee-b678-baae88118742%26prd%3Dyddzy%26prp%3D%26cd%3D%26cp%3D%26ruid%3D%26backurl%3D%26auid%3D%26uuid%3D%26partner%3D",
-   "source": "飞书校招表；秋招信库(手动导入)",
-   "ent": "外企",
    "cohort": "2027届"
   },
   {
@@ -79116,17 +79520,6 @@
    "cohort": "2027届"
   },
   {
-   "company": "东软集团",
-   "cat": "互联网/软件",
-   "date": "2026-09-02",
-   "roles": "软件研发、咨询、职能等（以官网为准）、算法工程师、人工智能工程师、网络安全工程师、通信安全工程师、技术管培生（灵犀计划）、Java开发工程师、C、嵌入式开发工程师、C++开发工程师、C#、.NET开发工程师、Android开发工程师等",
-   "note": "2027届校园招聘；官方投递入口见“投递入口”列。｜[含免笔试] 地点：北京/沈阳/大连/上海/武汉",
-   "portal": "https://neusoft-career.zhiye.com/",
-   "source": "飞书校招表；秋招信库(手动导入)",
-   "ent": "民企",
-   "cohort": "2027届"
-  },
-  {
    "company": "菲亚兰德集团",
    "cat": "互联网/软件",
    "date": "2026-09-02",
@@ -82587,18 +82980,6 @@
    "source": "飞书校招表；秋招信库(手动导入)",
    "ent": "民企",
    "cohort": "2027届"
-  },
-  {
-   "company": "欧摩威",
-   "cat": "半导体/电子",
-   "date": "2026-08-28",
-   "roles": "TalentAcquisitionIntern、SalesAssistantIntern、PM&MarketingIntern、SoftwareIntern、Information&CyberSecurityIntern等",
-   "note": "【纯实习】 地点：上海/重庆",
-   "portal": "https://mp.weixin.qq.com/s/Jp51OqR2kOVa-PStG4Uqdw",
-   "source": "飞书校招表",
-   "ent": "外企",
-   "cohort": "2027届、2028届（纯实习）",
-   "internOnly": true
   },
   {
    "company": "彭博Bloomberg",
@@ -100375,18 +100756,6 @@
    "internOnly": true
   },
   {
-   "company": "浩鲸科技",
-   "cat": "互联网/软件",
-   "date": "2026-03-18",
-   "roles": "AI大模型实习生 智能硬件实习生 Java开发实习生",
-   "note": "【纯实习·暑期实习】 地点：南京 厦门 福州",
-   "portal": "",
-   "source": "飞书校招表",
-   "ent": "民企",
-   "cohort": "2027届（纯实习）",
-   "internOnly": true
-  },
-  {
    "company": "锐我科技",
    "cat": "互联网/软件",
    "date": "2026-03-18",
@@ -106307,16 +106676,38 @@
   "马蜂窝": "互联网/软件",
   "鹏华基金": "金融",
   "默沙东": "中厂",
+  "六盘水市教育局": "教育",
+  "辽宁华远电力勘察设计有限公司": "房地产",
+  "安徽瑞合大数据科技有限公司": "互联网/软件",
+  "力特半导体（无锡）有限公司": "半导体/电子",
+  "广东冠玮智能科技有限公司": "智能制造/装备",
+  "广东远华新材料股份有限公司": "智能制造/装备",
+  "营口风光新材料股份有限公司": "能源",
+  "住富电梯科技有限公司": "智能制造/装备",
+  "广东普赛达材料科技股份有限公司": "能源",
+  "上海集成电路装备材料产业创新中心有限公司": "半导体/电子",
+  "苏州芯通微电子有限公司": "半导体/电子",
+  "苏州亿创特智能制造有限公司": "智能制造/装备",
+  "北京世纪宏图文化传播有限公司": "传媒/广告",
+  "钛能化学集团股份有限公司": "能源",
+  "安徽起源计划科技有限公司": "传媒/广告",
+  "南京恒电电子有限公司": "半导体/电子",
   "天津市津海天源电力技术有限公司": "智能制造/装备",
   "重庆华峰化工有限公司": "能源",
   "深圳麦格米特电气股份有限公司": "智能制造/装备",
-  "湖南铼硙科技有限公司": "智能制造/装备",
+  "湖南铼硙科技有限公司": "其他",
+  "贵州江山作物科技有限公司": "其他",
+  "宁夏宁创新材料科技有限公司": "智能制造/装备",
   "中山市行程金属表面处理有限公司": "智能制造/装备",
+  "深圳晟煜新能源科技有限公司": "智能制造/装备",
   "江西兄弟医药有限公司": "医药",
+  "长沙元光智算科技有限公司": "半导体/电子",
+  "中建科工集团绿色科技有限公司": "房地产",
   "上海品和消防设施检测有限公司": "专业服务/咨询",
-  "东能卓环勘察设计有限公司": "房地产",
   "佛山市松川机械设备有限公司": "智能制造/装备",
   "长沙卓然电商有限公司": "快消",
+  "湖南科亿索智能装备有限公司": "智能制造/装备",
+  "湖南伍爱创意文化科技有限公司": "传媒/广告",
   "江西兴氟中蓝新材料有限公司": "能源",
   "四川省场道工程有限公司": "房地产",
   "广东名门锁业有限公司": "智能制造/装备",
@@ -106325,12 +106716,20 @@
   "数字安徽有限责任公司": "互联网/软件",
   "山东省农村信用社联合社": "金融",
   "周大福珠宝金行（深圳）有限公司": "快消",
-  "华宇信息": "互联网/软件",
+  "泰昆集团": "其他",
   "威卡（中国）测量技术有限公司": "半导体/电子",
+  "华宇信息": "互联网/软件",
+  "四川省宜宾普什集团有限公司": "央企国企",
+  "浩鲸科技": "互联网/软件",
+  "深圳空管站": "央企国企",
   "网联清算有限公司": "互联网/软件",
   "海南文盛锆钛实业有限公司": "快消",
   "宜昌船舶柴油机有限公司": "智能制造/装备",
   "宁波金融资产管理股份有限公司": "金融",
+  "河南资本集团": "央企国企",
+  "龙旗科技": "半导体/电子",
+  "欧摩威": "能源",
+  "中国建科": "房地产",
   "中波轮船股份公司": "物流",
   "康化（上海）新药研发有限公司": "医药",
   "广东睿鹏材料科学有限公司": "能源",
@@ -106364,20 +106763,23 @@
   "江西一舟数据技术有限公司": "能源",
   "北京清能互联科技有限公司": "能源",
   "福州塔斯汀餐饮管理有限公司": "快消",
+  "恒鑫智能": "其他",
+  "山东玖瑞农业集团": "农牧/食品",
+  "天津市水务规划勘测设计有限公司": "能源",
   "广州博冠信息科技有限公司": "互联网/软件",
   "中国民用航空中南地区空中交通管理局": "央企国企",
   "郑州宇通集团有限公司": "汽车",
   "上海万木生源家居有限公司": "快消",
-  "浩鲸云计算科技股份有限公司": "互联网/软件",
   "北京瓦特曼智能科技有限公司": "半导体/电子",
   "沪联金融科技（上海）有限公司": "互联网/软件",
   "苏州科技大学天平学院": "教育",
   "广州豌豆思维科技有限公司": "教育",
+  "九方通逊": "物流",
   "深圳市飞速创新技术股份有限公司": "互联网/软件",
   "伊之密": "智能制造/装备",
   "广东小鹏汽车科技集团有限公司": "汽车",
+  "HelloTalk": "互联网/软件",
   "漯河市平平食品有限责任公司": "快消",
-  "九方通逊": "物流",
   "科锐国际(急招)": "专业服务/咨询",
   "江西铜业集团产融控股有限公司": "金融",
   "虹科": "互联网/软件",
@@ -106385,7 +106787,6 @@
   "广西柳药集团股份有限公司": "医药",
   "沃尔玛（中国）投资有限公司": "快消",
   "依视路陆逊梯卡": "服装服饰",
-  "天津市水务规划勘测设计有限公司": "能源",
   "浙江省旅游投资集团有限公司": "酒店/文旅",
   "上海晋飞碳纤科技股份有限公司": "智能制造/装备",
   "广东恒鑫智能装备股份有限公司": "智能制造/装备",
@@ -106401,6 +106802,7 @@
   "云南省第一人民医院": "医药",
   "中共青海省委组织部,青海省人力资源和社会保障厅,青海省政府国有资产监督管理委员会": "央企国企",
   "智岩科技": "互联网/软件",
+  "江西沃格光电集团股份有限公司": "半导体/电子",
   "中交天津航道局有限公司": "房地产",
   "中交华南勘察测绘科技有限公司": "专业服务/咨询",
   "智行国际公司": "房地产",
@@ -106457,6 +106859,7 @@
   "北京亦庄控股投资有限公司": "房地产",
   "睿智医药科技股份有限公司": "医药",
   "深圳市洲明科技股份有限公司": "半导体/电子",
+  "道旅科技": "互联网/软件",
   "中科宇航": "智能制造/装备",
   "深圳方正微电子": "半导体/电子",
   "天津医药集团": "医药",
@@ -106504,6 +106907,7 @@
   "武汉元光科技有限公司": "互联网/软件",
   "深圳硕日新能科技股份有限公司": "智能制造/装备",
   "南京市创新投资集团有限责任公司": "金融",
+  "国任财产保险股份有限公司": "金融",
   "上海联影智能科技股份有限公司": "互联网/软件",
   "天孚通信": "半导体/电子",
   "振德医疗用品股份有限公司": "医药",
@@ -106511,6 +106915,7 @@
   "华硕科技（苏州）有限公司": "半导体/电子",
   "东阳光集团": "医药",
   "北电数智": "互联网/软件",
+  "中海物业": "房地产",
   "沙钢集团": "央企国企",
   "西安巨坤科工贸有限公司": "央企国企",
   "云南南方地勘工程有限公司": "央企国企",
@@ -106569,11 +106974,9 @@
   "源升智能机器人（深圳）有限公司": "半导体/电子",
   "北京镁伽机器人科技有限公司": "半导体/电子",
   "新奥集团股份有限公司": "能源",
-  "安徽新华教育集团有限公司": "教育",
   "北京学纳百川教育科技有限公司": "教育",
   "TCL华星光电技术有限公司": "半导体/电子",
   "江苏长江商业银行": "金融",
-  "宜宾五粮液股份有限公司": "央企国企",
   "信达一汽商业保理有限公司": "央企国企",
   "安图生物": "医药",
   "无锡新东方": "教育",
@@ -106608,12 +107011,10 @@
   "中国通用技术（集团）控股有限责任公司": "智能制造/装备",
   "四川电力医院": "医药",
   "懂车帝": "智能制造/装备",
-  "中海物业": "房地产",
   "深圳市创客工场科技有限公司": "半导体/电子",
   "浙江信汇新材料股份有限公司（信汇材料）": "化工/材料",
   "中国诚通控股集团有限公司": "央企国企",
   "精智达": "半导体/电子",
-  "道旅科技Dida": "传媒/广告",
   "延安市事业单位": "央企国企",
   "中国铁路青藏集团有限公司": "物流",
   "广东吴川农村商业银行股份有限公司": "金融",
@@ -106631,6 +107032,7 @@
   "中国铁路成都局集团有限公司": "物流",
   "广东省建筑设计研究院集团股份有限公司": "房地产",
   "深圳市裕同包装科技股份有限公司": "智能制造/装备",
+  "杭州美仪自动化技术股份有限公司": "智能制造/装备",
   "新易盛": "半导体/电子",
   "敏视": "半导体/电子",
   "中国铁建国际集团": "房地产",
@@ -106844,7 +107246,6 @@
   "上海熔晟信息技术有限公司": "互联网/软件",
   "深圳农业与食品投资控股集团有限公司": "快消",
   "四川金济林农业科技有限公司": "农牧/食品",
-  "中国雄安集团": "房地产",
   "中化云龙有限公司": "能源",
   "中国核工业第五建设有限公司": "房地产",
   "杭州烛龙智元科技有限公司": "互联网/软件",
@@ -106979,7 +107380,6 @@
   "中华财险": "金融",
   "iGPSPORT迹驰": "传媒/广告",
   "航空工业宝胜": "能源",
-  "HelloTalk": "互联网/软件",
   "乖宝宠物": "快消",
   "千衍私募基金管理（上海）有限公司": "金融",
   "永卓控股有限公司": "智能制造/装备",
@@ -107025,7 +107425,6 @@
   "招商局仁和人寿保险股份有限公司": "金融",
   "中国长江航运集团有限公司": "物流",
   "深圳塘鹅智能有限公司": "互联网/软件",
-  "安徽艾约塔硅油有限公司": "快消",
   "北京交科公路勘察设计研究院有限公司": "房地产",
   "茂名石化实华股份有限公司": "能源",
   "浙江交工金筑交通建设有限公司": "房地产",
@@ -107130,7 +107529,6 @@
   "菲利斯太阳能科技有限公司": "能源",
   "高标科技": "半导体/电子",
   "金风科技股份有限公司": "能源",
-  "泰昆集团": "其他",
   "后摩智能": "半导体/电子",
   "苏亚金诚": "专业服务/咨询",
   "中汇会计师事务所": "专业服务/咨询",
@@ -107347,7 +107745,6 @@
   "中国铁路广州局集团有限公司": "物流",
   "凌云科技集团有限责任公司": "智能制造/装备",
   "中信建投(国际)金融控股有限公司": "金融",
-  "杭州美仪自动化技术股份有限公司": "智能制造/装备",
   "武汉启瑞药业有限公司": "医药",
   "蜡笔小新（福建）食品工业有限公司": "快消",
   "人福医药": "医药",
@@ -107778,7 +108175,6 @@
   "海盟控股": "物流",
   "辽宁省交通建设投资集团": "物流",
   "中国电信国际公司": "半导体/电子",
-  "龙旗科技": "半导体/电子",
   "C咖": "快消",
   "台山农商银行": "金融",
   "上海外服": "专业服务/咨询",
@@ -107960,7 +108356,6 @@
   "芯元时代（上海）科技有限公司": "半导体/电子",
   "维谛技术有限公司": "半导体/电子",
   "漱玉平民大药房连锁股份有限公司": "医药",
-  "江西沃格光电集团股份有限公司": "半导体/电子",
   "上海海贝丽致化妆品有限公司": "快消",
   "开利空调销售服务（上海）有限公司": "快消",
   "航空工业一飞院": "智能制造/装备",
@@ -108788,6 +109183,7 @@
   "中臣碧阳": "智能制造/装备",
   "东莞市步步高实验学校": "教育",
   "李锦记（新会）食品有限公司华南分公司": "快消",
+  "新代科技（苏州）有限公司": "半导体/电子",
   "米旗食品股份有限公司": "快消",
   "牧原食品集团股份有限公司": "农牧/食品",
   "浙江剑桥通信设备有限公司": "半导体/电子",
@@ -109005,6 +109401,7 @@
   "中国人寿保险股份有限公司北京市分公司": "金融",
   "侨益物流股份有限公司": "物流",
   "基恩士（中国）有限公司": "半导体/电子",
+  "北京数码大方科技股份有限公司": "互联网/软件",
   "广发银行股份有限公司长沙分行": "金融",
   "广州开发区控股集团有限公司": "金融",
   "中车青岛四方车辆研究所有限公司": "智能制造/装备",
@@ -109348,6 +109745,7 @@
   "中国铁塔股份有限公司重庆市分公司": "半导体/电子",
   "交通银行股份有限公司江西省分行": "金融",
   "中国人寿保险股份有限公司黑龙江省分公司": "金融",
+  "新华三技术有限公司": "半导体/电子",
   "安凯客车": "智能制造/装备",
   "联发科技": "半导体/电子",
   "深圳市白日梦网络科技有限公司": "互联网/软件",
@@ -110322,7 +110720,6 @@
   "研祥高科技控股集团有限公司": "互联网/软件",
   "交通银行股份有限公司苏州分行": "金融",
   "上海美迪西生物医药股份有限公司": "医药",
-  "国任财产保险股份有限公司": "金融",
   "新东方教育科技集团有限公司": "教育",
   "重庆西山科技股份有限公司": "医药",
   "金斯瑞生物科技股份有限公司": "医药",
@@ -110736,7 +111133,6 @@
   "无锡卓海科技": "半导体/电子",
   "晶萃光学": "半导体/电子",
   "镇海农商银行": "金融",
-  "山东玖瑞农业集团": "农牧/食品",
   "杰立美妆": "快消",
   "天津城建集团有限公司": "房地产",
   "时代一汽": "智能制造/装备",
@@ -113621,12 +114017,20 @@
   "赛纬股份": "能源",
   "恒邦股份": "智能制造/装备",
   "航天凯山石油": "智能制造/装备",
+  "瑞生国际律师事务所": "专业服务/咨询",
+  "后浪": "传媒/广告",
+  "财新显影": "传媒/广告",
+  "联合国开发计划署驻华代表处": "其他",
+  "ZINGOLAND": "游戏/文娱",
+  "北京海归协会": "其他",
+  "尚宸私募基金": "金融",
+  "无锡高新人才集团": "专业服务/咨询",
+  "网易青媒": "传媒/广告",
   "赛诺菲": "医药",
   "信璞投资": "金融",
   "21世纪经济报道": "传媒/广告",
   "致同会计师事务所": "专业服务/咨询",
   "ABC美好社会咨询社": "专业服务/咨询",
-  "文森律师事务所": "专业服务/咨询",
   "山东卫视": "传媒/广告",
   "MACA艺术中心": "游戏/文娱",
   "安永": "专业服务/咨询",
@@ -113868,7 +114272,6 @@
   "中兴通讯南京智能制造基地": "半导体/电子",
   "纽达投资": "金融",
   "中国国家地理科考旅行部": "传媒/广告",
-  "欧摩威": "半导体/电子",
   "睿兴投资": "金融",
   "锡宜·看世界": "传媒/广告",
   "求是网": "传媒/广告",
@@ -114419,7 +114822,6 @@
   "冰川网络": "互联网/软件",
   "锐我科技": "互联网/软件",
   "喜岳投资": "金融",
-  "浩鲸科技": "互联网/软件",
   "新奥能源研究院": "能源",
   "百度-管培实习生计划": "互联网/软件",
   "航空工业综合所": "专业服务/咨询",
